@@ -1,0 +1,6 @@
+print("Why couldn't the bike go up the hill?")
+input("")
+print("It was too (two) tired!!!")
+print("Ok ok ok. Why did Cinderella get kicked from the soccer team?")
+input("")
+print("She kept running away from the ball!!")
